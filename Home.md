@@ -1,4 +1,3 @@
-:::writing{variant="document" id="58321"}
 # Welcome to the Orvex Wiki!
 
 Welcome to the **Orvex Wiki** — the documentation hub for the Orvex project!
@@ -78,4 +77,3 @@ Features, APIs, documentation, and compatibility may change between versions.
 **Explore. Create. Expand.**
 
 *Welcome to Orvex.*
-:::
